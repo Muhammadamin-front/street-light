@@ -1,0 +1,51 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url("./pexels-van-mailian-2150452657-32404093.jpg") no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.container {
+  width: 200px;
+  height: 500px;
+  border: 2px solid;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  background: #000000;
+}
+.container > div {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid;
+  color: #ffffff;
+}
+.red {
+  background-color: rgb(255, 160, 160);
+  text-align: center;
+  align-content: center;
+  font-weight: bolder;
+  font-size: 25px;
+  font-family: sans-serif;
+}
+.yellow {
+  background-color: rgb(255, 255, 170);
+  text-align: center;
+  align-content: center;
+  font-weight: bolder;
+  font-size: 25px;
+  font-family: sans-serif;
+}
+.green {
+  background-color: rgb(149, 254, 149);
+  text-align: center;
+  align-content: center;
+  font-weight: bolder;
+  font-size: 25px;
+  font-family: sans-serif;
+}
